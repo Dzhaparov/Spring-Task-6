@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:th="http://www.thymeleaf.org">
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<div>
+    <tr th:each="car : ${cars}">
+        <td th:text="${car.model}">model</td>
+        <td th:text="${car.year}">year</td>
+        <td th:text="${car.marka}">marka</td>
+    </tr>
+</div>
+
+</body>
+</html>
